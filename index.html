@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perpustakaan Kampus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- bagian pembuka -->
+  <header>
+    <h1>Perpustakaan Kampus</h1>
+    <p>Temukan buku dan sumber digital yang mendukung perkuliahan.</p>
+  </header>
+
+  <main>
+    <!-- pencarian dan filter -->
+    <section>
+      <h2>Katalog</h2>
+      <input type="search" id="cari" placeholder="Cari informasi...">
+      <div class="filter">
+        <button class="aktif" data-kategori="Semua">Semua</button>
+        <button data-kategori="Layanan">Layanan</button>
+        <button data-kategori="Koleksi">Koleksi</button>
+        <button data-kategori="Digital">Digital</button>
+      </div>
+
+      <!-- tiga kartu informasi -->
+      <div class="daftar-kartu">
+        <article class="kartu" data-kategori="Layanan">
+          <small>Layanan</small>
+          <h3>Peminjaman buku</h3>
+          <p>Lihat panduan peminjaman dan pengembalian koleksi.</p>
+        </article>
+        <article class="kartu" data-kategori="Koleksi">
+          <small>Koleksi</small>
+          <h3>Buku teknologi web</h3>
+          <p>Temukan referensi HTML, CSS, JavaScript, dan perancangan web.</p>
+        </article>
+        <article class="kartu" data-kategori="Digital">
+          <small>Digital</small>
+          <h3>Referensi digital</h3>
+          <p>Dapatkan informasi akses e-book dan jurnal.</p>
+        </article>
+      </div>
+      <p id="kosong" hidden>Informasi tidak ditemukan.</p>
+    </section>
+
+    <!-- jadwal layanan -->
+    <section>
+      <h2>Jadwal Layanan</h2>
+      <table>
+        <tr><th>Layanan</th><th>Hari</th><th>Jam</th></tr>
+        <tr><td>Peminjaman buku</td><td>Senin–Jumat</td><td>08.00–16.00</td></tr>
+        <tr><td>Pengembalian</td><td>Senin–Jumat</td><td>08.00–16.00</td></tr>
+        <tr><td>Konsultasi referensi</td><td>Rabu–Jumat</td><td>10.00–14.00</td></tr>
+      </table>
+    </section>
+
+    <!-- formulir minat -->
+    <section>
+      <h2>Kirim Pertanyaan</h2>
+      <form id="form">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="topik">Topik</label>
+        <select id="topik" required>
+          <option value="">Pilih topik</option>
+          <option>Peminjaman</option>
+          <option>Rekomendasi buku</option>

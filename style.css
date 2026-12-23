@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f5f9;
+  color: #222;
+}
+
+header {
+  background: #17365d;
+  color: white;
+  text-align: center;
+  padding: 40px 16px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+button {
+  padding: 10px 16px;
+  border: 1px solid #17365d;
+  border-radius: 6px;
+  background: white;
+  color: #17365d;
+  cursor: pointer;
+}
+
+button.aktif, form button {
+  background: #17365d;
+  color: white;
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+/* 3 kolom di layar lebar */
+.daftar-kartu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.kartu, form {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+small {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #17365d;
+  color: white;
+}
+
+label {
+  display: block;
+  margin: 10px 0 4px;
+}
+
+form button {
+  margin-top: 12px;
+}
+
+/* tampilan HP: kartu jadi 1 kolom */
+@media (max-width: 600px) {
+  .daftar-kartu {
+    grid-template-columns: 1fr;
+  }
+  th, td {
+    padding: 6px;
+    font-size: 14px;
+  }
+}
